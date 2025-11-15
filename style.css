@@ -1,0 +1,85 @@
+*{
+    font-family: Arial, sans-serif;
+    margin: 0%;
+    box-sizing: border-box;
+    padding: 0%;
+}
+
+.profileimage {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+.fbpost {
+
+    width: 500px;
+    border: 1px solid #ccc;
+    margin: 20px auto;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+}
+.fbuser {
+    display: flex;
+    align-items: center;
+
+   
+}
+.fbusername   {
+    margin-left: 10px;
+    align-items: center;
+    
+}
+.img{
+    margin-top: 20px;
+}
+.like:hover {
+    background-color: #f0f0f0;
+}
+.comment:hover {
+    background-color: #f0f0f0;
+}
+.share:hover {
+    background-color: #f0f0f0;
+}
+.Buttons {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    border: none;
+    outline: none;
+}
+.like {
+    border: none;
+    outline: none;
+    background-color: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 5px;}
+.comment {
+    border: none;
+    outline: none;
+    background-color: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 5px;
+}
+.share {
+    border: none;
+    outline: none;
+    background-color: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 5px;
+}
+.fbpostcontent {
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+.hrline {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 10px 0;
+    height: 5px;
+}
